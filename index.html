@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+   <title>সেবাসংযোগ-নির্ভরতার সংযোগ, সুস্থ জীবনের প্রতিশ্রুতি</title>
+  <style>
+    body {margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,'Noto Sans Bengali',sans-serif;background:linear-gradient(to bottom,#0f172a,#0b1220);color:#f1f5f9;}
+    .container {max-width:900px;margin:0 auto;padding:16px;}
+    header {text-align:center;margin:20px 0;}
+    header h1 {font-size:1.8rem;margin:0;}
+    header p {font-size:0.9rem;color:#94a3b8;}
+    .card {background:rgba(17,24,39,.9);border-radius:16px;padding:16px;margin-bottom:20px;box-shadow:0 6px 20px rgba(0,0,0,.4);} 
+    .controls {display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin:10px 0;}
+    button {flex:1 1 auto;min-width:120px;padding:12px;border:none;border-radius:10px;cursor:pointer;font-weight:600;}
+    button.start {background:#16a34a;color:white;}
+    button.stop {background:#dc2626;color:white;}
+    button.reset {background:#334155;color:white;}
+    .status {text-align:center;font-size:0.9rem;color:#94a3b8;margin-top:10px;}
+    .grid {display:grid;gap:16px;grid-template-columns:1fr;}
+    @media(min-width:768px){.grid{grid-template-columns:1fr 1fr;}}
+    .log,.json {background:#0b1020;border:1px solid #1e293b;border-radius:12px;padding:12px;font-size:0.85rem;line-height:1.5;overflow:auto;}
+    .log{height:120px;}
+    .json{height:260px;white-space:pre;}
+    footer {font-size:0.75rem;color:#94a3b8;text-align:center;margin-top:20px;}
+    /* --- Logo placement styles --- */
+  .header-bar{display:flex;align-items:center;justify-content:center;gap:12px;flex-wrap:nowrap;margin-top:10px}
+  .logo-wrap{width:48px;height:48px;border-radius:12px;display:inline-flex;align-items:center;justify-content:center;overflow:hidden;box-shadow:0 8px 18px rgba(0,0,0,.35);border:1px solid #1f2937}
+  .logo-wrap img{width:100%;height:100%;object-fit:contain;background:transparent}
+  .logo-wrap.placeholder{background:linear-gradient(135deg,#16a34a,#22c55e)}
+  .logo-wrap.placeholder::after{content:'';font-weight:800;font-size:.7rem;letter-spacing:.06em;color:#052e16}
+  .brand-text h1{margin:0;font-size:1.6rem}
+  .brand-text p{margin:.25rem 0 0}
+  @media(min-width:768px){.brand-text h1{font-size:1.9rem}}
+</style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="header-bar">
+        <div class="logo-wrap placeholder" id="logoWrap" title=" ">
+          <!-- Replace src with your logo path -->
+          <img id="logoImg" src="1.png" alt=" " />
+        </div>
+        <div class="brand-text" style="text-align:center">
+          <h1>সেবাসংযোগ-নির্ভরতার সংযোগ, সুস্থ জীবনের প্রতিশ্রুতি</h1>
+          <p>মোবাইল বান্ধব APP — যা আপনার স্বাস্থ্যসেবায় উপকারী
+</p>
+        </div>
+      </div>
+    </header>
+
+    <div class="card">
+      <div class="controls">
+        <button class="start">▶️ শুরু</button>
+        <button class="stop">⏹️ থামান</button>
+        <button class="reset">↺ রিসেট</button>
+      </div>
+      <div class="status">অবস্থা: <span>প্রস্তুত</span></div>
+    </div>
+
+    <div class="grid">
+      <div class="card">
+        <h3>আপনার বার্তা</h3>
+        <div class="log">
+          [10:15] প্রশ্ন: আপনার নাম বলুন<br>
+          [10:16] শোনা হয়েছে: “রহিম উদ্দিন”<br>
+          [10:17] প্রশ্ন: আপনার বয়স কত?<br>
+          [10:18] শোনা হয়েছে: “আমার ৪৫ বছর”<br>
+          [10:19] প্রশ্ন: জরুরি সমস্যা কী?<br>
+          [10:20] শোনা হয়েছে: “বুকের ব্যথা”
+        </div>
+      </div>
+
+      <div class="card">
+        <div style="display:flex;justify-content:space-between;align-items:center;">
+          <h3>ডাক্তার যা দেখবে</h3>
+          <div>
+            <button style="padding:6px 10px;font-size:0.8rem;">📋 কপি</button>
+            <button style="padding:6px 10px;font-size:0.8rem;">⬇️ ডাউনলোড</button>
+          </div>
+        </div>
+        <pre class="json">{
+  "patient": {
+    "name_bn": "রহিম উদ্দিন",
+    "address_bn": "ঢাকা, বাংলাদেশ",
+    "age_years": 45,
+    "weight_kg": 70,
+    "height_cm": 165
+  },
+  "emergency_bn": "বুকের ব্যথা",
+  "meta": {
+    "timestamp": "2025-09-03T10:20:00Z"
+  }
+}</pre>
+      </div>
+    </div>
+
+    <footer>
+      THIS SITE IS UNDER CONSTRUCTION 
+    </footer>
+  </div>
+</body>
+</html>
